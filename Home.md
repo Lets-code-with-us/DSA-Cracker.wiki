@@ -32,9 +32,7 @@ Here are some badges representing the current status of the repository:
 - [![GitHub pull requests](https://img.shields.io/github/issues-pr/Lets-code-with-us/DSA-Cracker-?style=flat-square)](https://github.com/Lets-code-with-us/DSA-Cracker-/pulls)
 - [![Contributors](https://img.shields.io/github/contributors/Lets-code-with-us/DSA-Cracker-?style=flat-square)](https://github.com/Lets-code-with-us/DSA-Cracker-/graphs/contributors)
 - [![Last Commit](https://img.shields.io/github/last-commit/Lets-code-with-us/DSA-Cracker-?style=flat-square)](https://github.com/Lets-code-with-us/DSA-Cracker-/commits/main)
-# ## ### 
-
-These badges give you a quick overview of the repository's popularity and community engagement.
+### These badges give you a quick overview of the repository's popularity and community engagement.
 
 ### License
 
